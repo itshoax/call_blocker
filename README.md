@@ -24,4 +24,4 @@ Requires Android 10 (API 29) or newer.
 - Only one app can hold the call-screening role at a time (e.g. Truecaller may hold it).
 
 
-### I literally wrote create a call blocking app which blocks with certain prefix to claude, then gave some suggestions and also gave it some domain access and it build the app for me too.
+### I literally wrote create a call blocking app which blocks with certain prefix to claude, then gave some suggestions and also gave it some domain access and it build the app for me too. I have no experience in mobile development and don't wanna learn it too right now.
